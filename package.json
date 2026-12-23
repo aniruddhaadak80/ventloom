@@ -29,11 +29,11 @@
     "check": "bun run typecheck && bun run lint && bun run test:unit && bun run build"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
-    "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.11",
-    "next": "^15.5.29",
-    "turbo": "^2.11.13",
+    "@biomejs/biome": "^2.6.11",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "next": "^15.5.31",
+    "turbo": "^2.11.17",
     "typescript": "^5.9.2",
     "vitest": "^5.1.2"
   }
